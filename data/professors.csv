@@ -1,0 +1,5 @@
+professor_id,name,email_address,rank,course_id
+P1001,Michael John,michael@mycsu.edu,Senior Professor,DATA200
+P1002,Priya Singh,priya@mycsu.edu,Associate Professor,DATA201
+P1003,Jordan Lee,jordan@mycsu.edu,Lecturer,DATA202
+P1004,Sofia Ramos,sofia@mycsu.edu,Assistant Professor,DATA203

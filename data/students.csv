@@ -1,0 +1,6 @@
+student_id,first_name,last_name,email_address,course_id,grade,marks
+S1001,Sam,Carpenter,sam@mycsu.edu,DATA200,A,96
+S1002,Ana,Lopez,ana@mycsu.edu,DATA201,B,84
+S1003,Lee,Brown,lee@mycsu.edu,DATA202,C,74
+S1004,Mia,Chen,mia@mycsu.edu,DATA200,B,88
+S1005,Jordan,Patel,jordan.patel@mycsu.edu,DATA201,A,92
